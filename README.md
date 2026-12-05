@@ -5,7 +5,7 @@
 <p>
 <a href="https://github.com/AliAgabalayev/vp3d-temporal-spillover"><img src="assets/3d-vision.svg" width="212" alt="3D Computer Vision"></a>
 <a href="https://github.com/AliAgabalayev/sar-flood-segmentation-loco"><img src="assets/satellite-sar.svg" width="212" alt="Satellite Vision · SAR"></a>
-<a href="https://github.com/AliAgabalayev/ARC_Filter"><img src="assets/segmentation.svg" width="212" alt="Image Segmentation"></a>
+<a href="https://github.com/AliAgabalayev/sar-flood-segmentation-loco"><img src="assets/segmentation.svg" width="212" alt="Image Segmentation"></a>
 </p>
 
 ## Selected Work
@@ -26,5 +26,3 @@ I compared four preprocessing settings for RF-DETR on Fashionpedia.
 - **[Baku Sentinel](https://github.com/AliAgabalayev/Baku-Sentinel-Advanced-Flash-Flood-Forecasting-System)** · Flash-flood forecasting prototype with Team GALE.
 - **[CityPilot](https://github.com/celalthedon/citypilot)** · Contributed to decision logic and validation for a Baku transit disruption planner.
 - **[Ironhack Data & AI](https://github.com/AliAgabalayev/ironhack-data-ai-labs)** · Selected coursework, with solution and submission links.
-
-At TERZ, I worked on apparel image segmentation. The code and data are private.

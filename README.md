@@ -5,7 +5,7 @@
 <p>
 <a href="https://github.com/AliAgabalayev/vp3d-temporal-spillover"><img src="assets/3d-vision.svg" width="212" alt="3D Computer Vision"></a>
 <a href="https://github.com/AliAgabalayev/sar-flood-segmentation-loco"><img src="assets/satellite-sar.svg" width="212" alt="Satellite Vision · SAR"></a>
-<a href="https://github.com/AliAgabalayev/sar-flood-segmentation-loco"><img src="assets/segmentation.svg" width="212" alt="Image Segmentation"></a>
+<a href="https://github.com/AliAgabalayev/ARC_Filter"><img src="assets/segmentation.svg" width="212" alt="Image Segmentation"></a>
 </p>
 
 ## Selected Work

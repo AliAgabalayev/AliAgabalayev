@@ -16,7 +16,16 @@
 I changed detections at selected frames and measured how much the 3D predictions moved 200–500 ms away. The figure shows a separate exploratory impulse test.
 
 **[SAR Flood Segmentation](https://github.com/AliAgabalayev/sar-flood-segmentation-loco)**  
-I audited train–test overlap and evaluated the model on held-out flood events.
+*Team Lead · First Author · Computer Vision Engineer*
+
+Led Team GALE in developing a Sentinel-1 SAR flood mapping system and extended the project into a research study on model generalization.
+
+- Designed event-held-out experiments and audited dataset overlap.
+- Developed reproducible training, evaluation, and inference pipelines using DeepLabV3+ and SegFormer.
+- Investigated generalization failures and implemented terrain-aware and permanent-water post-processing.
+- Led experimental analysis and manuscript preparation.
+
+[Research & Manuscript](https://github.com/AliAgabalayev/sar-flood-segmentation-loco) · [ML Implementation & Mapping Prototype](https://github.com/AliAgabalayev/Flood-Damage-Detection)
 
 **[ARC Filter](https://github.com/AliAgabalayev/ARC_Filter)**  
 I compared four preprocessing settings for RF-DETR on Fashionpedia.
